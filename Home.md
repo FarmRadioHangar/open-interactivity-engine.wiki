@@ -1,4 +1,4 @@
-* https://farmradiohangar.github.io/fluffy-umbrella/
+* [Landing page](https://farmradiohangar.github.io/fluffy-umbrella/)
 * https://farmradiohangar.github.io/fluffy-umbrella/concept
 * https://farmradiohangar.github.io/fluffy-umbrella/overview/
 
