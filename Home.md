@@ -35,7 +35,39 @@ class Content
 ```
 
 ## Media types
-Content formats conform to the RFC 6838 Media Type (also know as MIME type) specification.
+Content formats conform to the RFC 6838 [Media Type](https://www.iana.org/assignments/media-types/media-types.xhtml) (also know as MIME type) specification.
+
+```d
+enum MediaType
+{
+    AudioMpeg,
+    TextPlain,
+    TextHtml,
+
+    // ...
+}
+
+interface ContentFormat
+{
+    static pure MediaType mediaType();
+}
+
+class TextFormat : ContentFormat
+{
+    static pure MediaType mediaType() 
+    { 
+        return MediaType.TextPlain; 
+    }
+}
+
+class Mp3Format : ContentFormat
+{
+    static pure MediaType mediaType() 
+    { 
+        return MediaType.AudioMpeg; 
+    }
+}
+```
 
 ## Adapters
 An _adapter_ implements a channel interface against a specific backend, service or platform.
