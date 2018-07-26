@@ -1,3 +1,7 @@
+* https://farmradiohangar.github.io/fluffy-umbrella/
+* https://farmradiohangar.github.io/fluffy-umbrella/concept
+* https://farmradiohangar.github.io/fluffy-umbrella/overview/
+
 ## Channels
 A _channel_ is a means for uni- or bidirectional communication with an _audience_. Each channel is an interface which defines a set of operations. Together, these operations determine the capabilities of the channel.
 
