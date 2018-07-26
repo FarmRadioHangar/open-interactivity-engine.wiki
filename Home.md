@@ -72,5 +72,17 @@ class Mp3Format : ContentFormat
 ## Adapters
 An _adapter_ implements a channel interface against a specific backend, service or platform.
 
+```d
+module nexmo_sms;
+
+class NexmoSmsAdapter : SmsChannel
+{
+    void sendSms(Audience recipients, Content message)
+    {
+        // code that talks to Nexmo's API
+    }
+}
+```
+
 ## Audience
 An _audience_ is a group of people who have been engaged to participate in a campaign. The audience interacts with the features of a campaign over a channel.
