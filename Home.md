@@ -17,6 +17,23 @@ Interactive radio _campaigns_ are schedulable and automated activities of audien
 ## Content
 Information available to campaigns for exchange over a channel is know as _content_. Content is available in different _formats_ and _languages_. Examples of formats are text, audio, and video. Instances of data which renders content in a specific format and in a specific language are referred to as _representations_ of that content.
 
+```dlang
+class ContentRep
+{
+    // ...
+
+    private ContentFormat format;
+    private Language lang;
+}
+
+class Content
+{
+    // ...
+
+    private ContentRep[] representations;
+}
+```
+
 ## Media types
 Content formats conform to the RFC 6838 Media Type (also know as MIME type) specification.
 
