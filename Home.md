@@ -38,7 +38,7 @@ class Content
 }
 ```
 
-## Media types
+### Media types
 Content formats conform to the RFC 6838 [Media Type](https://www.iana.org/assignments/media-types/media-types.xhtml) (also know as MIME type) specification.
 
 ```d
