@@ -1,7 +1,7 @@
 ## Channels
 A _channel_ is a means for uni- or bidirectional communication with an _audience_. Each channel is an interface which defines a set of operations. Together, these operations determine the capabilities of the channel.
 
-```
+```d
 interface SmsChannel
 {
     void sendSms(Audience recipients, Content message);
