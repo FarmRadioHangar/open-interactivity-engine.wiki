@@ -1,6 +1,6 @@
 * [Campaign page](https://farmradiohangar.github.io/fluffy-umbrella/)
-* [Conceptual overview](https://farmradiohangar.github.io/fluffy-umbrella/concept)
-* [Mockup](https://farmradiohangar.github.io/fluffy-umbrella/mockup/)
+* [Conceptual overview](https://farmradiohangar.github.io/fluffy-umbrella/concept/index.html)
+* [Mockup](https://farmradiohangar.github.io/fluffy-umbrella/mockup/index.html)
 
 ## Channels
 A _channel_ is a means for uni- or bidirectional communication with an _audience_. Each channel is an interface which defines a set of operations. Together, these operations determine the capabilities of the channel.
