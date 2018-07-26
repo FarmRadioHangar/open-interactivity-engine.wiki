@@ -1,0 +1,20 @@
+## Channels
+A _channel_ is a means for uni- or bidirectional communication with an _audience_. Each channel is an interface which defines a set of operations. Together, these operations determine the capabilities of the channel.
+
+## Features 
+_Features_ are configurable units of functionality that can be added to radio _campaigns_. Channels are the communication link between the _audience_ and a campaign feature. Multiple channels may be available for one feature.
+
+## Campaigns
+Interactive radio campaigns are schedulable and automated activities of audience interaction to exchange information.
+
+## Content
+Information available to campaigns for exchange over a channel is know as _content_. Content is available in different _formats_ and _languages_. Examples of formats are text, audio, and video. Instances of data which renders content in a specific format and in a specific language are referred to as _representations_ of that content.
+
+## Media types
+Content formats conform to the RFC 6838 Media Type (also know as MIME type) specification.
+
+## Adapters
+An _adapter_ implements a channel interface against a specific backend, service or platform.
+
+## Audience
+An _audience_ is a group of people who have been engaged to participate in a campaign. The audience interacts with the features of a campaign over a channel.
