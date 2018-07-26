@@ -2,7 +2,7 @@
 A _channel_ is a means for uni- or bidirectional communication with an _audience_. Each channel is an interface which defines a set of operations. Together, these operations determine the capabilities of the channel.
 
 ## Features 
-_Features_ are configurable units of functionality that can be added to radio _campaigns_. Channels are the communication link between the _audience_ and a campaign feature. Multiple channels may be available for one feature.
+_Features_ are configurable units of functionality that can be added to radio _campaigns_. Channels are the communication link between the audience and a campaign feature. Multiple channels may be available for one feature.
 
 ## Campaigns
 Interactive radio _campaigns_ are schedulable and automated activities of audience interaction to exchange information.
