@@ -1,4 +1,4 @@
-# Polls
+# Open Survey Engine
 
 * [Campaign page](https://farmradiohangar.github.io/open-survey-engine/)
 * [Conceptual overview](https://farmradiohangar.github.io/open-survey-engine/concept/index.html)
